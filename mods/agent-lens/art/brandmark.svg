@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <clipPath id="bm-clip"><rect width="32" height="20"/></clipPath>
+    <mask id="bm-stripes">
+      <rect width="32" height="32" fill="#fff"/>
+      <rect y="14" width="32" height="1" fill="#000"/>
+      <rect y="16.5" width="32" height="1.25" fill="#000"/>
+    </mask>
+  </defs>
+  <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#262420" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="16" cy="20" r="8" fill="#EDB843" clip-path="url(#bm-clip)" mask="url(#bm-stripes)"/>
+  <path d="M8 23H24" stroke="#f2efe8" stroke-opacity="0.35" stroke-linecap="round"/>
+</svg>

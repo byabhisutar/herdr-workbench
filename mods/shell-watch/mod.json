@@ -1,0 +1,2 @@
+{ "place": "none", "title": "Shells",
+  "palette": [{ "title": "Toggle shells sidebar", "command": "layout.toggle", "args": { "id": "shells" }, "words": "terminal running commands" }] }

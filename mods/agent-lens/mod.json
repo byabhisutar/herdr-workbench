@@ -1,0 +1,142 @@
+{
+  "place": "none",
+  "title": "Agent Lens",
+  "palette": [
+    {
+      "title": "Agent Lens: Build mode",
+      "command": "layout.select",
+      "args": {
+        "stack": "workbench",
+        "child": "live"
+      },
+      "words": "agent session composer terminal",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Agent Lens: Understand mode",
+      "command": "layout.select",
+      "args": {
+        "stack": "workbench",
+        "child": "understand"
+      },
+      "words": "explain learn",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Agent Lens: Changes mode",
+      "command": "layout.select",
+      "args": {
+        "stack": "workbench",
+        "child": "review"
+      },
+      "words": "diff review git",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Agent Lens: Activity mode",
+      "command": "layout.select",
+      "args": {
+        "stack": "workbench",
+        "child": "activity"
+      },
+      "words": "timeline history",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Agent Lens: Lite mode automatic",
+      "command": "agent-lens.lite-auto",
+      "words": "performance low end laptop smooth battery animations",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Agent Lens: Lite mode on",
+      "command": "agent-lens.lite-on",
+      "words": "performance low end laptop smooth battery animations",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Agent Lens: Lite mode off",
+      "command": "agent-lens.lite-off",
+      "words": "performance full animations",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Git: Clone",
+      "command": "agent-lens.git-clone",
+      "words": "clone repository github download copy",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Git: Initialize Repository",
+      "command": "agent-lens.git-init",
+      "words": "init new repository",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Git: Fetch",
+      "command": "agent-lens.git-fetch",
+      "words": "fetch remote",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Git: Pull",
+      "command": "agent-lens.git-pull",
+      "words": "pull",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Git: Push",
+      "command": "agent-lens.git-push",
+      "words": "push",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Git: Sync",
+      "command": "agent-lens.git-sync",
+      "words": "sync pull push",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Git: Checkout to\u2026",
+      "command": "agent-lens.git-checkout",
+      "words": "switch branch checkout",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Git: Create Branch\u2026",
+      "command": "agent-lens.git-branch",
+      "words": "new branch",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Git: Merge Branch\u2026",
+      "command": "agent-lens.git-merge",
+      "words": "merge",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Git: Stash (Include Untracked)",
+      "command": "agent-lens.git-stash",
+      "words": "stash save",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Git: Pop Latest Stash",
+      "command": "agent-lens.git-stash-pop",
+      "words": "stash pop apply",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "Git: Undo Last Commit",
+      "command": "agent-lens.git-undo",
+      "words": "undo reset commit",
+      "group": "Agent Lens"
+    },
+    {
+      "title": "GitHub: Checkout Pull Request\u2026",
+      "command": "agent-lens.git-pr-checkout",
+      "words": "pull request pr checkout",
+      "group": "Agent Lens"
+    }
+  ]
+}
